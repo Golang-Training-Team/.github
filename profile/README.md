@@ -25,18 +25,4 @@ The project models the end-to-end operations of modern digital credit cards:
 
 ---
 
-## 📂 Key Repositories
-
-- **[`docs`](https://github.com/Golang-Training-Team/docs):** Central documentation, delivery roadmap, and architecture specifications.
-- **[`pkg`](https://github.com/Golang-Training-Team/pkg):** Shared foundational packages (`errors`, `logger`, `middleware`).
-- **Core Services:**
-  - [`fincard-customer-credit-service`](https://github.com/Golang-Training-Team/fincard-customer-credit-service) — Customer KYC & Credit Underwriting.
-  - [`fincard-card-ledger-service`](https://github.com/Golang-Training-Team/fincard-card-ledger-service) — Virtual Cards & Transaction Ledger.
-  - [`fincard-billing-payment-service`](https://github.com/Golang-Training-Team/fincard-billing-payment-service) — Installments & Payment Processing.
-- **Blueprints & Tooling:**
-  - [`sample-service`](https://github.com/Golang-Training-Team/sample-service) & [`sample-worker`](https://github.com/Golang-Training-Team/sample-worker) — ECS and Lambda starter templates.
-  - [`fincard-agent-skills`](https://github.com/Golang-Training-Team/fincard-agent-skills) — CI/CD review playbooks and automated workflows.
-
----
-
 *Continuous learning, high code quality, and engineering excellence.* 🚀
